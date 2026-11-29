@@ -1,5 +1,9 @@
 # FixIt Campus
 
+
+> [!CAUTION]
+> Esta rama define una posible Migración de todo el proyecto de T2.
+
 FixIt Campus es un sistema de gestión del mantenimiento de un campus. Cualquier persona del campus avisa de una avería con una foto, y el equipo de mantenimiento la asigna, la sigue y la cierra desde un panel web. Cada incidencia tiene una prioridad y una fecha objetivo, las facturas de los proveedores externos quedan unidas a la avería que arreglan, y un servicio en Python convierte los datos en gráficos.
 
 Proyecto Intermodular · 2.º de Desarrollo de Aplicaciones Multiplataforma (2.º DAM) · Curso 2026-2027.
